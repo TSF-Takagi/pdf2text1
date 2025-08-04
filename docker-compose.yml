@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  pdf2text:
+    build: .
+    container_name: pdf2text1
+    volumes:
+      - ./input:/app/input
+      - ./output:/app/output
+      - ./logs:/app/logs
+      - ./src:/app/src
+    working_dir: /app
+    environment:
+      - LOG_LEVEL=INFO
+    command: tail -f /dev/null  # コンテナを起動状態に保つ

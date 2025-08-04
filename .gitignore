@@ -1,0 +1,30 @@
+# Vendor directory
+/vendor/
+
+# Composer lock file (keep it for production, ignore for development)
+# composer.lock
+
+# Log files
+/logs/*.log
+/logs/*.log.*
+
+# Output files
+/output/*
+!/output/.gitkeep
+
+# Input files (for security, don't commit actual PDFs)
+/input/*
+!/input/.gitkeep
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker
+.env
